@@ -43,6 +43,7 @@
   <tr><td>각 방송사의 스트리밍 서버</td><td>사용자가 고른 방송을 재생하기 위해 접속합니다.</td></tr>
   <tr><td><a href="https://musicbrainz.org/">MusicBrainz</a></td><td>기본 커버를 보완하기 위해 곡 제목을 검색어로 전송합니다. 받은 결과와 기기의 가수·앨범·재생 시간을 비교하여 일치 여부를 판단합니다. 음원 파일과 폴더 경로는 전송하지 않습니다.</td></tr>
   <tr><td><a href="https://coverartarchive.org/">Cover Art Archive</a> 및 이미지 제공 서버</td><td>일치한 앨범의 공개 식별자로 커버 이미지를 요청하고 기기에 저장합니다. Wi-Fi와 모바일 데이터를 모두 사용하며 이미 받은 커버는 재사용합니다.</td></tr>
+  <tr><td><a href="https://picsum.photos/">Lorem Picsum</a> 및 이미지 제공 서버</td><td>앨범 커버를 찾지 못한 곡의 대체 사진을 다운로드하여 기기에 저장합니다. 곡 ID를 SHA-256으로 변환한 불투명 시드만 전송하며 곡 제목·가수·음원 파일·폴더 경로는 전송하지 않습니다. Wi-Fi와 모바일 데이터를 모두 사용하고 받은 사진은 재사용합니다.</td></tr>
 </table>
 <p>인터넷 통신의 특성상 위 서버들은 접속한 기기의 IP 주소를 알 수 있으며, 각 서버의 개인정보 처리는 해당 운영자의 정책을 따릅니다.</p>
 
@@ -67,7 +68,7 @@
 <p>이 방침이 바뀌면 이 페이지에 게시합니다. 문의는 <a href="https://github.com/pjh3152/RiccoRadio-app/issues">GitHub Issues</a>에 남겨 주세요.</p>
 
 <h2>Summary (English)</h2>
-<p>RiccoRadio has no accounts, ads or analytics, and the developer does not collect any personal data. Favorites, one last playback item and position, selected-folder metadata, artwork cache, settings and an optional diagnostic log (off by default) are stored on the device. A listening history is not retained. The app contacts the public Radio Browser directory to list stations (and reports a station ID once when it starts playing, for popularity counts) and connects to each broadcaster's streaming server to play audio; these servers can see the device's IP address. To replace missing or RiccoTune placeholder covers, the app sends song titles to MusicBrainz and requests matched artwork from Cover Art Archive and its image servers over Wi-Fi or mobile data. Audio files and local folder paths are never uploaded; downloaded artwork is cached and original MP3 files are unchanged.</p>
+<p>RiccoRadio has no accounts, ads or analytics, and the developer does not collect any personal data. Favorites, one last playback item and position, selected-folder metadata, artwork cache, settings and an optional diagnostic log (off by default) are stored on the device. A listening history is not retained. The app contacts the public Radio Browser directory to list stations (and reports a station ID once when it starts playing, for popularity counts) and connects to each broadcaster's streaming server to play audio; these servers can see the device's IP address. To replace missing or RiccoTune placeholder covers, the app sends song titles to MusicBrainz and requests matched artwork from Cover Art Archive and its image servers over Wi-Fi or mobile data. If album art is unavailable, the app downloads a fallback photograph from Lorem Picsum and its image servers using an opaque SHA-256 seed, without sending song titles or artists to that service. Audio files and local folder paths are never uploaded; downloaded artwork is cached and original MP3 files are unchanged.</p>
 </main>
 </body>
 </html>
